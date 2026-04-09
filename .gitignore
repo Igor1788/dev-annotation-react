@@ -1,0 +1,5 @@
+# packages/dev-annotation-react/.gitignore
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
